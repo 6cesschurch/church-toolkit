@@ -58,3 +58,7 @@
 - `skills/`가 원본입니다. `python3 tools/pack.py`가 `dist/사역자-도구함.zip`을 만듭니다.
 - `tests/run.sh`로 시험합니다. `examples/`는 지어낸 교회이고 `uv run tools/make_examples.py`로 다시 만듭니다.
 - 실제 교회의 이름, 주보, PPT를 이 폴더에 넣지 않습니다.
+
+## 사용 조건
+
+MIT. 누구나 쓰고 고치고 나눠도 됩니다. 글꼴은 처음 쓸 때 따로 내려받으며 글꼴마다의 조건을 따릅니다. [LICENSE](LICENSE)
