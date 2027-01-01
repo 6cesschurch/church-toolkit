@@ -56,7 +56,7 @@
 
 새 판으로 바꿀 때도 1~3을 그대로 한다. `우리교회/`와 만든 파일, 다른 스킬은 바뀌지 않는다.
 
-다른 길: 플러그인으로도 쓸 수 있다(`/plugin marketplace add 6cesschurch/church-toolkit` 다음 `/plugin install church-toolkit@church-toolkit`). 터미널의 클로드 코드에서 확인했다. 스킬 이름은 `/church-toolkit:worship-ppt`처럼 앞에 꾸러미 이름이 붙는다. 플러그인은 이 폴더의 `AGENTS.md`를 대화에 실어 주지 않으므로 꼭 지킬 것은 스킬마다 적어 둔다. 판 번호를 고정하지 않아 고칠 때마다 새 판이 된다. 비개발자용 안내 초안은 `docs/플러그인-안내.html`. 챗지피티(Codex)와 제미나이(Antigravity)에서도 돌아가게 만들었지만 시험하지 않았고, 안내하지 않는다.
+다른 길: 플러그인으로도 쓸 수 있다(`/plugin marketplace add 6cesschurch/church-toolkit` 다음 `/plugin install church-toolkit@church-toolkit`). 터미널의 클로드 코드에서 확인했다. 스킬 이름은 `/church-toolkit:worship-ppt`처럼 앞에 꾸러미 이름이 붙는다. 플러그인은 이 폴더의 `AGENTS.md`를 대화에 실어 주지 않으므로 꼭 지킬 것은 스킬마다 적어 둔다. 판 번호를 고정하지 않아 고칠 때마다 새 판이 된다. 비개발자용 안내 초안은 `docs/index.html`. 챗지피티(Codex)와 제미나이(Antigravity)에서도 돌아가게 만들었지만 시험하지 않았고, 안내하지 않는다.
 
 ## 꼭 읽어 주세요
 
