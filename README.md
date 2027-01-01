@@ -39,7 +39,7 @@
    github.com/6cesschurch/church-toolkit 의 사역자 도구함을 이 폴더에 가져오고, 쓰는 데 필요한 프로그램도 깔아 줘
    ```
 
-3. 다 됐다고 하면 지난주 예배 PPT와 주보를 놓고 "처음 설정 해 줘"라고 말합니다. 알아듣지 못하면 같은 폴더에서 새 대화를 열고 다시 말합니다.
+3. 다 됐다고 하면 **같은 폴더에서 새 대화를 열고**, 지난주 예배 PPT와 주보를 놓고 "처음 설정 해 줘"라고 말합니다. (가져온 그 대화에서는 새 도구가 아직 보이지 않습니다.)
 
 새 판이 나오면 같은 폴더에서 "사역자 도구함을 새 판으로 바꿔 줘"라고 말합니다. 우리 교회 설정과 만든 파일은 그대로 있습니다.
 
@@ -48,10 +48,10 @@
 사용자가 위 문장을 말했으면 이렇게 한다. 사용자는 컴퓨터를 잘 모를 수 있으니 하는 일을 짧고 쉬운 말로 알린다.
 
 1. 이 저장소를 **임시 폴더**에 받는다. 사용자가 연 폴더에 바로 받지 않는다. git이 있으면 `git clone --depth 1 https://github.com/6cesschurch/church-toolkit.git 임시폴더`, 없으면 `https://github.com/6cesschurch/church-toolkit/archive/refs/heads/main.zip`을 받아 임시 폴더에 푼다.
-2. 받은 폴더에서 `python3 tools/install.py "사용자가 연 폴더"`를 돌린다(파이썬이 없고 uv가 있으면 `uv run tools/install.py …`, 윈도우는 `python` 또는 `py`). 스킬이 `.claude/skills`와 `.agents/skills`에 놓인다. 스킬을 손으로 옮기지 않는다.
+2. 받은 폴더에서 `python3 tools/install.py "사용자가 연 폴더"`를 돌린다(파이썬이 없고 uv가 있으면 `uv run tools/install.py …`, 윈도우는 `python` 또는 `py`). 스킬이 `.claude/skills`와 `.agents/skills`에, 안내 글(`README.md`, `AGENTS.md`, `CLAUDE.md`, `LICENSE`)이 맨 위에, 지어낸 교회의 보기가 `예시/`에 놓인다. 이 도구는 파일을 복사만 한다. 스킬을 손으로 옮기지 않는다. `예시/우리교회`는 보기일 뿐이고, 사용자의 설정은 처음 설정 때 맨 위의 `우리교회/`에 생긴다.
 3. 임시 폴더를 지운다.
-4. [uv](https://docs.astral.sh/uv/)와 [LibreOffice](https://www.libreoffice.org/)가 있는지 보고, 없으면 그 컴퓨터의 방법으로 깐다(맥은 Homebrew나 공식 설치 파일, 윈도우는 winget). 깔기 전에 무엇을 까는지 한 줄로 말한다. 깔지 못하면 무엇이 안 되는지 말한다: uv가 없으면 아무것도 만들 수 없고, LibreOffice가 없으면 미리 보기와 쪽 넘침 확인, `.ppt` 악보 읽기가 안 된다.
-5. 다 됐으면 "도구함을 가져왔어요. 지난주 예배 PPT와 주보를 놓고 '처음 설정 해 줘'라고 말해 주세요"라고 알린다.
+4. [uv](https://docs.astral.sh/uv/)와 [LibreOffice](https://www.libreoffice.org/)가 있는지 보고(맥의 LibreOffice는 `soffice` 명령이 없어도 `/Applications/LibreOffice.app`이 있으면 깔린 것이다), 없으면 그 컴퓨터의 방법으로 깐다(맥은 Homebrew나 공식 설치 파일, 윈도우는 winget). 깔기 전에 무엇을 까는지 한 줄로 말한다. 깔지 못하면 무엇이 안 되는지 말한다: uv가 없으면 아무것도 만들 수 없고, LibreOffice가 없으면 미리 보기와 쪽 넘침 확인, `.ppt` 악보 읽기가 안 된다.
+5. 다 됐으면 "도구함을 가져왔어요. 이 폴더에서 새 대화를 열고, 지난주 예배 PPT와 주보를 놓고 '처음 설정 해 줘'라고 말해 주세요"라고 알린다. 가져온 대화에서는 새 스킬이 목록에 보이지 않는다.
 6. 같은 대화에서 이어서 일을 받았는데 스킬이 목록에 보이지 않으면 `.claude/skills/<이름>/SKILL.md`를 직접 읽고 따른다.
 
 새 판으로 바꿀 때도 1~3을 그대로 한다. `우리교회/`와 만든 파일, 다른 스킬은 바뀌지 않는다.
