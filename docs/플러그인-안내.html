@@ -52,11 +52,42 @@ th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #E3E9EF;font-siz
 td code,p code,li code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;background:#EEF2F6;border-radius:6px;padding:1px 6px;white-space:nowrap}
 .step ol,.step ul{margin:6px 0 0 18px;font-size:15px;color:#51606F}
 @media(max-width:760px){table,tbody,tr,td,th{display:block}th{display:none}td{border:0;padding:6px 16px}tr{border-bottom:1px solid #E3E9EF;padding:8px 0}}
+.ui{background:#fff;border:1px solid #C3CED9;border-radius:12px;box-shadow:0 2px 8px rgba(24,33,43,.10);font-size:12.5px;color:#18212B;overflow:hidden;line-height:1.5}
+.ui .bar{background:#F1F4F7;border-bottom:1px solid #E3E9EF;padding:6px 10px;font-size:11.5px;color:#51606F}
+.ui .pad{padding:12px}
+.msg{border:1px solid #C3CED9;border-radius:14px;padding:10px 12px;min-height:64px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.msg .r{display:flex;justify-content:space-between;align-items:center;color:#51606F}
+.send{width:24px;height:24px;border-radius:7px;background:#C8623C;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip{border:1px solid #C3CED9;border-radius:8px;padding:3px 8px;background:#fff;white-space:nowrap}
+.file{border:1px solid #C3CED9;border-radius:8px;padding:3px 8px;background:#F1F4F7;font-size:12px;white-space:nowrap}
+.hl{outline:2.5px solid #E5484D;outline-offset:2px;border-radius:8px;position:relative}
+.pin{display:inline-flex;width:20px;height:20px;border-radius:10px;background:#E5484D;color:#fff;font-weight:700;font-size:12px;align-items:center;justify-content:center;font-style:normal;flex:none}
+.hl>.pin{position:absolute;top:-12px;right:-12px}
+.set{display:grid;grid-template-columns:92px 1fr;min-height:170px}
+.set .nav{background:#F7F9FB;border-right:1px solid #E3E9EF;padding:8px 6px;display:flex;flex-direction:column;gap:3px;color:#51606F}
+.set .nav span{padding:3px 6px;border-radius:6px}.set .nav .on{background:#E3E9EF;color:#18212B;font-weight:600}
+.set .main{padding:10px 12px}
+.dark{background:#18212B;color:#fff;border-radius:7px;padding:3px 9px;font-size:12px;white-space:nowrap}
+.menu{border:1px solid #C3CED9;border-radius:8px;box-shadow:0 4px 12px rgba(24,33,43,.15);padding:4px;background:#fff;display:inline-block}
+.menu div{padding:4px 8px;border-radius:6px;white-space:nowrap}
+.pick{background:#E4EAFB}
+.shotimg{position:relative}.shotimg img{width:100%;display:block;border-radius:10px;box-shadow:0 2px 8px rgba(24,33,43,.15)}
+.shotimg .pin{position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 3px #fff}
+.note{font-size:12px;color:#51606F;margin-top:6px;text-align:center}
+.flow{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;gap:8px;align-items:stretch;margin-top:8px}
+.flow .arr{display:flex;align-items:center;justify-content:center;color:#51606F;font-size:22px}
+.flow .card b.big{display:inline-flex;width:30px;height:30px;border-radius:15px;background:#2B50D9;color:#fff;align-items:center;justify-content:center;margin-right:8px}
+.flow .card h3{display:flex;align-items:center}.flow .card p{font-size:14px;color:#51606F;margin-top:6px}
+.demo{display:grid;grid-template-columns:1fr 40px 1fr;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:20px;box-shadow:0 1px 4px rgba(24,33,43,.08);margin-bottom:16px}
+.demo .arr{text-align:center;font-size:26px;color:#51606F}
+.res{display:flex;gap:10px;flex-wrap:wrap}.res .file{background:#E4EAFB;border-color:#B9C7F2}
+@media(max-width:760px){.flow{grid-template-columns:1fr}.flow .arr{transform:rotate(90deg)}.demo{grid-template-columns:1fr}.demo .arr{transform:rotate(90deg)}}
 </style></head><body>
 <div class="wrap"><header><div class="logo">SAYOKAI<span>사역자 도구함</span></div><a href="#" style="font-size:15px">sayokai로 가기</a></header>
 <div style="padding:20px 0 44px"><h1>플러그인으로 깔고 쓰는 법</h1>
 <p class="sub">한 번 깔아 두면, 클로드에게 "이번 주 예배 PPT 만들어 줘"라고 말하기만 하면 돼요. 컴퓨터를 잘 몰라도 차례대로 따라 하면 됩니다. 10분쯤 걸려요.</p>
-<p class="small">주황색 "확인 전" 표시가 붙은 곳은 만든 사람이 실제 앱 화면에서 아직 눌러 보지 못한 곳이에요. 공개 전에 지웁니다.</p></div></div>
+<div class="flow"><div class="card"><h3><b class="big">1</b>한 번 깔기</h3><p>설정에서 주소 하나를 붙여 넣어요. 5분.</p></div><div class="arr">→</div><div class="card"><h3><b class="big">2</b>우리 교회 등록</h3><p>지난주 PPT와 주보를 놓고 "처음 설정 해 줘". 한 번만.</p></div><div class="arr">→</div><div class="card"><h3><b class="big">3</b>매주 말 한마디</h3><p>이번 주 내용을 놓고 "예배 PPT 만들어 줘".</p></div></div><p class="small" style="margin-top:18px">그림 가운데 회색 테두리 그림은 이해를 돕는 그림이라 실제 화면과 조금 다를 수 있어요. 주황색 "확인 전" 표시가 붙은 곳은 만든 사람이 실제 앱 화면에서 아직 눌러 보지 못한 곳이에요. 공개 전에 지웁니다.</p></div></div>
 
 <section><div class="wrap"><h2>시작하기 전에</h2><p class="lead">아래가 있으면 돼요.</p>
 <div class="cards">
@@ -66,15 +97,15 @@ td code,p code,li code{font-family:ui-monospace,Menlo,Consolas,monospace;font-si
 </div></div></section>
 
 <section class="alt"><div class="wrap"><h2>1. 깔기 <span class="tag">한 번만</span></h2><p class="lead">어두운 칸의 글은 "복사"를 눌러 그대로 붙여 넣으세요. 한 글자도 고치지 않아요.</p>
-<div class="step"><div class="n">1</div><div><h3>클로드 앱에서 Code 탭과 작업 폴더 열기</h3><p>클로드 앱을 열고 위쪽의 <b>Code</b>를 눌러요. "폴더 열기"에서 문서 안에 <b>사역자-도구함</b>이라는 새 폴더를 만들어 고릅니다. 우리 교회 양식과 만든 파일이 이 폴더에 모여요. 다음부터도 늘 이 폴더를 엽니다.</p></div><div class="shot">Code 탭에서 새 폴더를 고르는 그림</div></div>
-<div class="step"><div class="n">2</div><div><h3>설정에서 "마켓플레이스 추가" 열기</h3><ol><li>클로드 앱의 <b>설정</b>을 열어요.</li><li>왼쪽에서 <b>플러그인</b>을 눌러요.</li><li>오른쪽 위의 <b>추가</b>를 누르고 <b>마켓플레이스 추가</b>를 골라요.</li></ol><p class="ok">마켓플레이스는 "플러그인을 모아 둔 곳"이라는 뜻이에요. 사역자 도구함이 있는 곳을 클로드에게 알려 주는 단계예요.</p></div><div class="shot">설정 → 플러그인 → 추가를 누른 그림</div></div>
-<div class="step"><div class="n">3</div><div><h3>주소 넣고 "동기화" 누르기</h3><p><b>URL</b> 칸에 아래 글을 붙여 넣어요.</p><div class="say"><span class=cmd>6cesschurch/church-toolkit</span><button>복사</button></div><ul><li><b>자동으로 동기화</b>는 켠 채로 둬요. 도구함이 고쳐지면 저절로 새 판이 돼요.</li><li><b>동기화</b>를 눌러요.</li></ul><p class="ok">"신뢰할 수 있는 마켓플레이스만 추가하세요"라는 알림은 누구에게나 뜨는 알림이에요. 이 도구함에 무엇이 들었는지는 <a href="https://github.com/6cesschurch/church-toolkit">공개</a>돼 있어요.</p><p class="ok">목록에 <b>church-toolkit</b>이 생기면 눌러서 <b>설치</b>해요. <span class="tag q">확인 전</span></p></div><div class="shot" style="padding:0;border:0"><img src="img/add-marketplace.png" alt="마켓플레이스 추가 창: URL 칸에 6cesschurch/church-toolkit, 자동으로 동기화 켬, 동기화 단추" style="width:100%;border-radius:10px;box-shadow:0 2px 8px rgba(24,33,43,.15)"></div></div>
-<div class="step"><div class="n">4</div><div><h3>새 대화 열기</h3><p>깐 직후의 대화에서는 새 재주가 아직 보이지 않아요. <b>같은 폴더에서 새 대화</b>를 하나 열어요. 대화 칸 아래에서 일하는 곳이 <b>클라우드가 아니라 이 컴퓨터</b>로 돼 있는지 보세요. 내 컴퓨터의 파일과 프로그램을 써야 해요. <span class="tag q">확인 전</span></p><p class="ok"><b>잘 깔렸는지 보기:</b> 대화 칸에 <code>/church</code>까지만 쳐 보세요. <code>/church-toolkit:church-setup</code> 같은 줄이 목록에 뜨면 된 거예요. <span class="tag q">확인 전</span></p></div><div class="shot">빗금을 치면 뜨는 목록 그림</div></div>
-<div class="step"><div class="n">5</div><div><h3>필요한 프로그램 두 가지</h3><p>파일을 만들 때 쓰는 무료 프로그램 둘(uv, LibreOffice)이 있어야 해요. 직접 찾지 말고 클로드에게 맡기세요. 중간에 허락을 물으면 허용합니다.</p><div class="say"><span>uv와 LibreOffice가 이 컴퓨터에 깔려 있는지 보고, 없으면 깔아 줘</span><button>복사</button></div><p class="ok">쇼츠를 처음 만들 때는 받아쓰기 부품을 2GB쯤 더 받아요. 한 번만 받습니다.</p></div><div></div></div>
+<div class="step"><div class="n">1</div><div><h3>클로드 앱에서 Code 탭과 작업 폴더 열기</h3><p>클로드 앱을 열고 위쪽의 <b>Code</b>를 눌러요. "폴더 열기"에서 문서 안에 <b>사역자-도구함</b>이라는 새 폴더를 만들어 고릅니다. 우리 교회 양식과 만든 파일이 이 폴더에 모여요. 다음부터도 늘 이 폴더를 엽니다.</p></div><div><div class="ui"><div class="bar">클로드 앱 · Code 탭</div><div class="pad"><div class="msg"><span style="color:#9AA7B4">무엇을 도와드릴까요?</span><div class="r"><span>＋</span><span class="send">↑</span></div></div><div class="chips"><span class="chip hl">사역자-도구함 ▾<i class="pin">1</i></span><span class="chip">이 컴퓨터 ▾</span></div></div></div><p class="note">① 대화 칸 아래에서 폴더를 골라요</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>설정에서 "마켓플레이스 추가" 열기</h3><ol><li>클로드 앱의 <b>설정</b>을 열어요.</li><li>왼쪽에서 <b>플러그인</b>을 눌러요.</li><li>오른쪽 위의 <b>추가</b>를 누르고 <b>마켓플레이스 추가</b>를 골라요.</li></ol><p class="ok">마켓플레이스는 "플러그인을 모아 둔 곳"이라는 뜻이에요. 사역자 도구함이 있는 곳을 클로드에게 알려 주는 단계예요.</p></div><div><div class="ui"><div class="bar">설정</div><div class="set"><div class="nav"><span>계정</span><span>결제</span><span>사용량</span><span>기능</span><span class="on hl">플러그인<i class="pin">1</i></span><span>Code</span></div><div class="main"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:15px">플러그인</b><span class="dark hl">추가 ▾<i class="pin">2</i></span></div><div style="text-align:right;margin-top:14px"><span class="menu"><div class="pick hl">마켓플레이스 추가<i class="pin">3</i></div></span></div></div></div></div><p class="note">①플러그인 → ②추가 → ③마켓플레이스 추가</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>주소 넣고 "동기화" 누르기</h3><p><b>URL</b> 칸에 아래 글을 붙여 넣어요.</p><div class="say"><span class=cmd>6cesschurch/church-toolkit</span><button>복사</button></div><ul><li><b>자동으로 동기화</b>는 켠 채로 둬요. 도구함이 고쳐지면 저절로 새 판이 돼요.</li><li><b>동기화</b>를 눌러요.</li></ul><p class="ok">"신뢰할 수 있는 마켓플레이스만 추가하세요"라는 알림은 누구에게나 뜨는 알림이에요. 이 도구함에 무엇이 들었는지는 <a href="https://github.com/6cesschurch/church-toolkit">공개</a>돼 있어요.</p><p class="ok">목록에 <b>church-toolkit</b>이 생기면 눌러서 <b>설치</b>해요. <span class="tag q">확인 전</span></p></div><div><div class="shotimg"><a href="img/add-marketplace.png" target="_blank"><img src="img/add-marketplace.png" alt="마켓플레이스 추가 창"></a><i class="pin" style="left:2%;top:47%">1</i><i class="pin" style="left:82%;top:69%">2</i><i class="pin" style="left:78%;top:91%">3</i></div><p class="note">① 주소 붙여 넣기 → ② 켠 채로 두기 → ③ 동기화 (실제 화면. 누르면 크게 보여요)</p></div></div>
+<div class="step"><div class="n">4</div><div><h3>새 대화 열기</h3><p>깐 직후의 대화에서는 새 재주가 아직 보이지 않아요. <b>같은 폴더에서 새 대화</b>를 하나 열어요. 대화 칸 아래에서 일하는 곳이 <b>클라우드가 아니라 이 컴퓨터</b>로 돼 있는지 보세요. 내 컴퓨터의 파일과 프로그램을 써야 해요. <span class="tag q">확인 전</span></p><p class="ok"><b>잘 깔렸는지 보기:</b> 대화 칸에 <code>/church</code>까지만 쳐 보세요. <code>/church-toolkit:church-setup</code> 같은 줄이 목록에 뜨면 된 거예요. <span class="tag q">확인 전</span></p></div><div><div class="ui"><div class="bar">새 대화</div><div class="pad"><div class="menu" style="display:block;margin-bottom:8px;font-family:ui-monospace,Menlo,monospace;font-size:11.5px"><div class="pick">/church-toolkit:church-setup</div><div>/church-toolkit:church-bulletin</div><div>/church-toolkit:worship-ppt</div><div>/church-toolkit:sermon-shorts</div></div><div class="msg"><span style="font-family:ui-monospace,Menlo,monospace">/church</span><div class="r"><span>＋</span><span class="send">↑</span></div></div><div class="chips"><span class="chip">사역자-도구함 ▾</span><span class="chip hl">이 컴퓨터 ▾<i class="pin">!</i></span></div></div></div><p class="note">이 넷이 뜨면 잘 깔린 거예요. "클라우드"가 아닌지도 보세요</p></div></div>
+<div class="step"><div class="n">5</div><div><h3>필요한 프로그램 두 가지</h3><p>파일을 만들 때 쓰는 무료 프로그램 둘(uv, LibreOffice)이 있어야 해요. 직접 찾지 말고 클로드에게 맡기세요. 중간에 허락을 물으면 허용합니다.</p><div class="say"><span>uv와 LibreOffice가 이 컴퓨터에 깔려 있는지 보고, 없으면 깔아 줘</span><button>복사</button></div><p class="ok">쇼츠를 처음 만들 때는 받아쓰기 부품을 2GB쯤 더 받아요. 한 번만 받습니다.</p></div><div><div class="ui"><div class="bar">중간에 이런 물음이 떠요</div><div class="pad"><p>명령을 실행할까요?</p><p style="font-family:ui-monospace,Menlo,monospace;font-size:11.5px;background:#F1F4F7;border-radius:6px;padding:4px 6px;margin:6px 0">brew install --cask libreoffice</p><div style="display:flex;gap:6px;justify-content:flex-end"><span class="chip">거부</span><span class="dark hl">허용<i class="pin">✓</i></span></div></div></div><p class="note">프로그램을 깔아도 되는지 묻는 거예요</p></div></div>
 </div></section>
 
 <section><div class="wrap"><h2>2. 쓰는 법</h2><p class="lead">두 가지 길이 있어요. 평소에는 그냥 말로 하면 되고, 클로드가 못 알아들을 때만 명령을 쓰세요.</p>
-<table><tr><th style="width:22%">하려는 일</th><th style="width:36%">말로 하기</th><th>명령으로 하기</th></tr>
+<div class="demo"><div><div class="ui"><div class="pad"><div class="msg"><div><div class="chips" style="margin:0 0 8px"><span class="file">이번 주 순서.txt</span><span class="file">20장 악보.png</span></div>이번 주 예배 PPT 만들어 줘</div><div class="r"><span>＋</span><span class="send">↑</span></div></div></div></div><p class="note">파일을 끌어다 놓고, 말하고, 보내기</p></div><div class="arr">→</div><div><div class="res"><span class="file">7월9일-예배.pptx</span><span class="file">확인용 그림</span></div><p style="font-size:15px;color:#51606F;margin-top:10px">쓰던 양식 그대로 이번 주 내용만 바뀐 파일이 <b>이번주</b> 폴더에 생겨요. 비워 둔 곳과 확인할 곳을 함께 알려 줘요.</p></div></div><table><tr><th style="width:22%">하려는 일</th><th style="width:36%">말로 하기</th><th>명령으로 하기</th></tr>
 <tr><td><b>처음 설정</b><br>한 번만</td><td>지난주 예배 PPT와 주보를 대화 칸에 끌어다 놓고<br>"처음 설정 해 줘"</td><td><code>/church-toolkit:church-setup</code></td></tr>
 <tr><td><b>예배 PPT</b></td><td>이번 주 순서(주보), 악보, 성경 본문 글을 놓고<br>"이번 주 예배 PPT 만들어 줘"</td><td><code>/church-toolkit:worship-ppt</code></td></tr>
 <tr><td><b>주보</b></td><td>이번 주 순서와 소식을 놓고<br>"이번 주 주보 만들어 줘"</td><td><code>/church-toolkit:church-bulletin</code></td></tr>
@@ -86,8 +117,8 @@ td code,p code,li code{font-family:ui-monospace,Menlo,Consolas,monospace;font-si
 <div class="card"><h3>만든 파일은 여기 있어요</h3><ul><li><b>우리교회</b> 폴더: 등록한 양식</li><li><b>이번주</b> 폴더 안의 날짜 폴더: 그 주의 PPT와 주보, 확인용 그림</li><li><b>쇼츠</b> 폴더: 만든 영상</li></ul></div>
 </div>
 <h2 style="margin-top:40px">처음 해 보면 이렇게 흘러가요</h2><p class="lead">지어낸 교회의 자료로 실제로 해 본 차례예요.</p>
-<div class="step"><div class="n">가</div><div><h3>"처음 설정 해 줘"</h3><ol><li>교회 이름과 악보를 어떻게 쓰는지 물어요(매주 줄지, 모아 둔 것을 쓸지).</li><li>내 PPT와 주보를 양식으로 넣어 둬요.</li><li>지난주 내용으로 한 번 다시 만들어 원본과 나란히 보여 줘요. 다른 곳이 없는지 봐 주세요.</li></ol><p class="ok">2분쯤 걸렸어요.</p></div><div class="shot">원본과 만든 것을 나란히 놓은 그림</div></div>
-<div class="step"><div class="n">나</div><div><h3>"이번 주 예배 PPT 만들어 줘"</h3><ol><li>받은 순서대로 장을 만들어요. 배경과 글꼴은 쓰던 그대로예요.</li><li>받지 못한 것은 지어내지 않고 <b style="color:#C8102E">붉은 글씨 "확인 필요"</b>로 비워 둬요(성경 본문 글, 자막).</li><li>양식에 자리가 없어 넣지 못한 순서가 있으면 알려 줘요.</li></ol><p class="ok">2~3분쯤 걸렸어요. 붉은 글씨가 남은 장은 예배 전에 꼭 채워 주세요.</p></div><div class="shot">만든 PPT 12장을 한눈에 보는 그림</div></div>
+<div class="step"><div class="n">가</div><div><h3>"처음 설정 해 줘"</h3><ol><li>교회 이름과 악보를 어떻게 쓰는지 물어요(매주 줄지, 모아 둔 것을 쓸지).</li><li>내 PPT와 주보를 양식으로 넣어 둬요.</li><li>지난주 내용으로 한 번 다시 만들어 원본과 나란히 보여 줘요. 다른 곳이 없는지 봐 주세요.</li></ol><p class="ok">2분쯤 걸렸어요.</p></div><div><div class="shotimg"><img src="img/setup-beside.jpg" alt="위는 원본 주보, 아래는 다시 만든 주보"></div><p class="note">위가 원본, 아래가 다시 만든 것 (지어낸 교회)</p></div></div>
+<div class="step"><div class="n">나</div><div><h3>"이번 주 예배 PPT 만들어 줘"</h3><ol><li>받은 순서대로 장을 만들어요. 배경과 글꼴은 쓰던 그대로예요.</li><li>받지 못한 것은 지어내지 않고 <b style="color:#C8102E">붉은 글씨 "확인 필요"</b>로 비워 둬요(성경 본문 글, 자막).</li><li>양식에 자리가 없어 넣지 못한 순서가 있으면 알려 줘요.</li></ol><p class="ok">2~3분쯤 걸렸어요. 붉은 글씨가 남은 장은 예배 전에 꼭 채워 주세요.</p></div><div><div class="shotimg"><img src="img/ppt-made.jpg" alt="만든 예배 PPT 12장"></div><p class="note">만든 12장. 8, 10, 11번은 붉은 "확인 필요"</p></div></div>
 </div></section>
 
 <section class="alt"><div class="wrap"><h2>3. 새 판 받기와 지우기</h2><p class="lead"></p>
