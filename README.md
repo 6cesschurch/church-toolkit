@@ -30,13 +30,33 @@
 
 ## 시작하기
 
-1. `사역자-도구함.zip`의 압축을 풉니다.
-2. 쓰는 AI의 컴퓨터용 프로그램에서 **그 폴더를 엽니다.**
-   - 클로드: Claude Code (데스크톱 앱의 Code 탭)
-   - 챗지피티(Codex)와 제미나이(Antigravity)에서도 돌아가게 만들었지만 시험하지 않았고, 안내하지 않습니다.
-3. "처음 설정 해 줘"라고 말합니다.
+내려받는 파일이 없습니다. 문장 하나를 붙여 넣으면 클로드가 가져옵니다.
 
-클로드에서는 플러그인으로도 쓸 수 있습니다. 이 폴더에서 `/plugin marketplace add ./` 다음 `/plugin install church-toolkit@church-toolkit`.
+1. 클로드 컴퓨터 앱의 **Code 탭**에서 새 폴더를 하나 만들어 엽니다(예: 문서 안의 "사역자-도구함").
+2. 아래 문장을 붙여 넣습니다. 중간에 허락을 물으면 허용합니다.
+
+   ```text
+   github.com/6cesschurch/church-toolkit 의 사역자 도구함을 이 폴더에 가져오고, 쓰는 데 필요한 프로그램도 깔아 줘
+   ```
+
+3. 다 됐다고 하면 지난주 예배 PPT와 주보를 놓고 "처음 설정 해 줘"라고 말합니다. 알아듣지 못하면 같은 폴더에서 새 대화를 열고 다시 말합니다.
+
+새 판이 나오면 같은 폴더에서 "사역자 도구함을 새 판으로 바꿔 줘"라고 말합니다. 우리 교회 설정과 만든 파일은 그대로 있습니다.
+
+### 가져오는 법 (이 글을 읽는 AI에게)
+
+사용자가 위 문장을 말했으면 이렇게 한다. 사용자는 컴퓨터를 잘 모를 수 있으니 하는 일을 짧고 쉬운 말로 알린다.
+
+1. 이 저장소를 **임시 폴더**에 받는다. 사용자가 연 폴더에 바로 받지 않는다. git이 있으면 `git clone --depth 1 https://github.com/6cesschurch/church-toolkit.git 임시폴더`, 없으면 `https://github.com/6cesschurch/church-toolkit/archive/refs/heads/main.zip`을 받아 임시 폴더에 푼다.
+2. 받은 폴더에서 `python3 tools/install.py "사용자가 연 폴더"`를 돌린다(파이썬이 없고 uv가 있으면 `uv run tools/install.py …`, 윈도우는 `python` 또는 `py`). 스킬이 `.claude/skills`와 `.agents/skills`에 놓인다. 스킬을 손으로 옮기지 않는다.
+3. 임시 폴더를 지운다.
+4. [uv](https://docs.astral.sh/uv/)와 [LibreOffice](https://www.libreoffice.org/)가 있는지 보고, 없으면 그 컴퓨터의 방법으로 깐다(맥은 Homebrew나 공식 설치 파일, 윈도우는 winget). 깔기 전에 무엇을 까는지 한 줄로 말한다. 깔지 못하면 무엇이 안 되는지 말한다: uv가 없으면 아무것도 만들 수 없고, LibreOffice가 없으면 미리 보기와 쪽 넘침 확인, `.ppt` 악보 읽기가 안 된다.
+5. 다 됐으면 "도구함을 가져왔어요. 지난주 예배 PPT와 주보를 놓고 '처음 설정 해 줘'라고 말해 주세요"라고 알린다.
+6. 같은 대화에서 이어서 일을 받았는데 스킬이 목록에 보이지 않으면 `.claude/skills/<이름>/SKILL.md`를 직접 읽고 따른다.
+
+새 판으로 바꿀 때도 1~3을 그대로 한다. `우리교회/`와 만든 파일, 다른 스킬은 바뀌지 않는다.
+
+다른 길: 클로드 코드의 플러그인으로도 쓸 수 있다(`/plugin marketplace add 6cesschurch/church-toolkit` 다음 `/plugin install church-toolkit@church-toolkit`, 터미널의 클로드 코드에서). 챗지피티(Codex)와 제미나이(Antigravity)에서도 돌아가게 만들었지만 시험하지 않았고, 안내하지 않는다.
 
 ## 꼭 읽어 주세요
 
@@ -55,7 +75,7 @@
 
 ## 만드는 사람에게
 
-- `skills/`가 원본입니다. `python3 tools/pack.py`가 `dist/사역자-도구함.zip`을 만듭니다.
+- `skills/`가 원본입니다. `python3 tools/install.py 쓸폴더`가 쓸 폴더에 놓고, `python3 tools/pack.py`가 같은 모양의 `dist/사역자-도구함.zip`을 만듭니다.
 - `tests/run.sh`로 시험합니다. `examples/`는 지어낸 교회이고 `uv run tools/make_examples.py`로 다시 만듭니다.
 - 실제 교회의 이름, 주보, PPT를 이 폴더에 넣지 않습니다.
 
