@@ -7,7 +7,9 @@ description: 이번 주 주보를 교회가 쓰던 주보 모양 그대로 만�
 
 양식은 처음 한 번만 만들고, 매주 내용만 바꾼다. 매주 새로 그리면 모양이 흔들린다.
 
-`우리교회/교회.json`이 없으면 `church-setup`부터 한다. 아래 `scripts/`는 이 스킬 폴더의 것이다. `uv run scripts/이름.py ...`로 부르면 필요한 것이 저절로 깔린다. uv가 없으면 `pip install lxml python-docx pillow pypdfium2` 뒤에 `python3`로 부른다.
+`우리교회/교회.json`이 없으면 `church-setup`부터 한다. 아래 `scripts/`는 이 스킬 폴더의 것이다. 스킬 폴더는 `${CLAUDE_SKILL_DIR}`다(이 글자가 풀리지 않고 그대로 보이면 이 `SKILL.md`가 있는 폴더다). 명령에는 `uv run "스킬 폴더/scripts/이름.py"`처럼 전체 경로를 적는다. 작업은 사용자가 연 폴더에서 한다. `uv run scripts/이름.py ...`로 부르면 필요한 것이 저절로 깔린다. uv가 없으면 `pip install lxml python-docx pillow pypdfium2` 뒤에 `python3`로 부른다.
+
+상대는 컴퓨터를 잘 모르는 사역자일 수 있다. 한국어로 짧고 쉽게 말하고, 성도의 이름, 헌금, 전화번호를 인터넷에 올리거나 검색하지 않는다.
 
 ## 매주
 
