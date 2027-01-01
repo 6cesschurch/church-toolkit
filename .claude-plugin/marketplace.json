@@ -1,0 +1,8 @@
+{
+  "name": "church-toolkit",
+  "owner": {"name": "church-toolkit"},
+  "description": "교회 사역자를 위한 도구함",
+  "plugins": [
+    {"name": "church-toolkit", "source": "./", "description": "교회가 쓰던 양식 그대로 예배 PPT와 주보를 만들고 설교 쇼츠를 만드는 도구함"}
+  ]
+}

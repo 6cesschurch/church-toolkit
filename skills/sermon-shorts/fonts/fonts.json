@@ -1,0 +1,16 @@
+[
+  {"family": "Pretendard SemiBold", "file": "Pretendard-SemiBold.otf", "sha256": "c89bc43027dc7cde5726e96223376f8eec09302b2fc1f8147fd5b57cfc376118",
+   "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-SemiBold.otf"},
+  {"family": "Pretendard ExtraBold", "file": "Pretendard-ExtraBold.otf", "sha256": "c35fe941b7568d52a96010561540e47f9d3948dfde66ba25bc1908233e0a40cd",
+   "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-ExtraBold.otf"},
+  {"family": "Pretendard Black", "file": "Pretendard-Black.otf", "sha256": "94628b0bcea8936b6e5c30d98d685eb9bbaffb0fe2ed255542ecc656c248e021",
+   "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-Black.otf"},
+  {"family": "Black Han Sans", "file": "BlackHanSans-Regular.ttf", "sha256": "31960809284026681774a8e52dc19ebcad26cf69b0ad9d560f288296fbb52739",
+   "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/blackhansans/BlackHanSans-Regular.ttf"},
+  {"family": "Noto Serif KR Medium", "file": "NotoSerifKR-Medium.otf", "sha256": "4635a54699624f9235ff4511e932dd8229edce678bdb00d43f46b4668b151062",
+   "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif2.003/Serif/SubsetOTF/KR/NotoSerifKR-Medium.otf"},
+  {"family": "Noto Serif KR SemiBold", "file": "NotoSerifKR-SemiBold.otf", "sha256": "a63051d299d7219132a98ff3c2b76a62022344e50e9f3b50fdb9b0ee4560f583",
+   "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif2.003/Serif/SubsetOTF/KR/NotoSerifKR-SemiBold.otf"},
+  {"family": "Noto Serif KR Bold", "file": "NotoSerifKR-Bold.otf", "sha256": "263408609ef416d597718ea91055379867d3e7086fa32f049996995d4e715e55",
+   "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif2.003/Serif/SubsetOTF/KR/NotoSerifKR-Bold.otf"}
+]

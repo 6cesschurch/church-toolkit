@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+dist/
+.venv/
+*.otf
+*.ttf
+.pytest_cache/
